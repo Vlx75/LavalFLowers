@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | Floarea Ta</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <a class="logo" href="index.html">🌸 Floarea Ta</a>
+      <nav class="nav">
+        <a href="index.html">Acasă</a>
+        <a href="despre.html">Despre</a>
+        <a href="produse.html">Produse</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="contact.html" class="btn active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <h1 id="comanda">Contact & comenzi</h1>
+    <p>Completează formularul și îți răspundem în cel mai scurt timp.</p>
+
+    <form id="contactForm" class="form" action="mailto:valentin.polexici@example.com" method="post" enctype="text/plain">
+      <label>Nume
+        <input type="text" name="Nume" required />
+      </label>
+      <label>Email
+        <input type="email" name="Email" required />
+      </label>
+      <label>Mesaj
+        <textarea name="Mesaj" rows="5" required></textarea>
+      </label>
+      <button type="submit" class="btn primary">Trimite</button>
+    </form>
+
+    <h2 id="livrare">Livrare</h2>
+    <p>Livrare în București și zonele limitrofe. Pentru comenzi urgente, te rugăm să ne suni.</p>
+
+    <div class="contact-details">
+      <p><strong>Telefon:</strong> 07xx xxx xxx</p>
+      <p><strong>Email:</strong> contact@floareata.ro</p>
+      <p><strong>Adresă:</strong> Str. Exemplu 10, București</p>
+      <p><a href="https://maps.google.com" target="_blank" rel="noopener">Vezi pe Google Maps</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p class="container tiny">© 2026 Floarea Ta</p>
+  </footer>
+  <script src="assets/main.js"></script>
+</body>
+</html>
